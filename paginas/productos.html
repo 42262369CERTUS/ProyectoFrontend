@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Integra Shop</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-base="../">
+    <div id="navbar"></div>
+    <div id="carrito"></div>
+
+    <main class="seccion-animada">
+        <h2>Catálogo de productos</h2>
+        <div class="filtros">
+            <div class="campo"><label for="buscar">Buscar</label><input type="search" id="buscar" placeholder="Nombre del producto"></div>
+            <div class="campo"><label for="categoria">Categoría</label><select id="categoria"><option value="todas">Todas</option></select></div>
+            <div class="campo"><label for="orden">Ordenar por</label>
+                <select id="orden">
+                    <option value="relevancia">Relevancia</option>
+                    <option value="menor">Precio: menor a mayor</option>
+                    <option value="mayor">Precio: mayor a menor</option>
+                    <option value="nombre">Nombre (A-Z)</option>
+                </select></div>
+        </div>
+        <p class="resultados" id="resultados" aria-live="polite"></p>
+        <section class="productos" id="grid" aria-label="Catálogo"></section>
+    </main>
+    <dialog id="modalDetalle" aria-label="Detalle del producto"></dialog>
+
+    <div id="footer"></div>
+
+    <script src="../js/datos.js" defer></script>
+    <script src="../js/carrito.js" defer></script>
+    <script src="../js/componentes.js" defer></script>
+    <script src="../js/productos.js" defer></script>
+</body>
+</html>

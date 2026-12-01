@@ -1,0 +1,108 @@
+/* Puntos de quiebre y preferencias de movimiento */
+/* ---------- Tabletas ---------- */
+
+@media (max-width: 1024px) {
+    header {
+        padding: 1rem 4%;
+    }
+
+    .lista-navegacion {
+        gap: .9rem;
+        font-size: .95rem;
+    }
+
+    .productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nosotros {
+        gap: 2rem;
+    }
+}
+
+/* ---------- Teléfonos ---------- */
+
+@media (max-width: 760px) {
+    header {
+        flex-wrap: wrap;
+        gap: .75rem;
+        padding: .85rem 1rem;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .lista-navegacion {
+        width: 100%;
+        min-width: 0;
+        justify-content: space-between;
+        gap: .5rem;
+        overflow-x: auto;
+        font-size: .9rem;
+    }
+
+    .portada {
+        padding: 5rem 1.25rem;
+    }
+
+    main,
+    .comparativa,
+    .nosotros,
+    .contacto {
+        padding: 3rem 1.25rem;
+    }
+
+    .productos,
+    .nosotros {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-contacto,
+    .formulario-contacto fieldset {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-contacto {
+        padding: 1.25rem;
+    }
+
+    .acciones-formulario {
+        flex-direction: column-reverse;
+    }
+
+    .acciones-formulario button {
+        width: 100%;
+    }
+
+    footer {
+        flex-direction: column;
+        padding: 1.25rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .seccion-animada {
+        opacity: 1;
+        transform: none;
+        transition: opacity 160ms ease;
+    }
+
+    .productos .imagen-producto {
+        opacity: 1;
+        transform: none;
+        transition: opacity 160ms ease;
+    }
+
+    .tabla-comparativa tbody tr {
+        transition: none;
+    }
+}
+@media (max-width:1024px){.estadisticas{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){
+  .bloque{padding:3rem 1.25rem}
+  .filtros{grid-template-columns:1fr}
+  .estadisticas{grid-template-columns:1fr 1fr}
+  .suscripcion,.buscador{flex-direction:column}
+}

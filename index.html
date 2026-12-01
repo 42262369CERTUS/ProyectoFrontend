@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Integra Shop</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-base="">
+    <div id="navbar"></div>
+    <div id="carrito"></div>
+
+    <section class="portada" id="inicio">
+        <h1>Todo lo que necesitas</h1>
+        <p>Productos seleccionados para hacer tu día más sencillo.</p>
+        <a class="boton-portada" href="paginas/productos.html">Ver productos</a>
+        <form class="buscador" id="buscador" role="search">
+            <input type="search" id="q" placeholder="Busca un producto…" aria-label="Buscar producto">
+            <button class="enviar" type="submit">Buscar</button>
+        </form>
+    </section>
+
+    <main class="seccion-animada">
+        <h2>Productos destacados</h2>
+        <section class="productos" id="destacados" aria-label="Productos destacados"></section>
+    </main>
+
+    <section class="bloque seccion-animada">
+        <h2>Explora por categoría</h2>
+        <div class="chips" id="categorias"></div>
+    </section>
+
+    <section class="bloque contacto seccion-animada">
+        <h2>Recibe nuestras novedades</h2>
+        <p>Suscríbete y te avisamos de nuevas ofertas.</p>
+        <form class="suscripcion" id="suscripcion" novalidate>
+            <div class="campo">
+                <label for="correoSub">Correo electrónico</label>
+                <input type="email" id="correoSub" placeholder="ana@correo.com">
+                <small class="error" id="errSub"></small>
+            </div>
+            <button class="enviar" type="submit" style="margin-top:1.5rem">Suscribirme</button>
+        </form>
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="js/datos.js" defer></script>
+    <script src="js/carrito.js" defer></script>
+    <script src="js/componentes.js" defer></script>
+    <script src="js/inicio.js" defer></script>
+</body>
+</html>
